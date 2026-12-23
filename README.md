@@ -1,4 +1,3 @@
 ﻿# Duostal
 
-Publiczna strona. Kod zrodlowy nie jest w tym repozytorium.
-
+Publiczna strona. Kod źródłowy nie jest w tym repozytorium.
